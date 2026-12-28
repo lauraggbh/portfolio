@@ -1,0 +1,156 @@
+/* Portfolio de Laura Gómez */
+
+@font-face {
+  font-family: "Inter";
+  src: url("fonts/inter.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: dark;
+  --fondo: #191919;
+  --panel: #242424;
+  --texto: #e1e0de;
+  --gris: #9b9b9b;
+  --linea: #373737;
+  --verde: #6fb58a;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--fondo);
+  color: var(--texto);
+  font: 16px/1.6 "Inter", system-ui, sans-serif;
+}
+
+h1, h2, p, figure, dl, dd, ol { margin: 0; }
+
+a {
+  color: inherit;
+  text-decoration-color: #6b6b6b;
+  text-underline-offset: 4px;
+}
+a:hover { color: var(--verde); }
+:focus-visible { outline: 2px solid var(--verde); outline-offset: 4px; border-radius: 2px; }
+
+img { display: block; max-width: 100%; height: auto; }
+
+.saltar { position: absolute; left: 16px; top: -60px; padding: 10px 16px; background: var(--panel); z-index: 1; }
+.saltar:focus { top: 8px; }
+
+/* Estructura */
+
+.barra {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 16px;
+  font-size: 14px;
+}
+.barra a { display: inline-flex; align-items: center; min-height: 44px; color: var(--gris); text-decoration: none; }
+.barra a:hover { color: var(--verde); }
+.barra i { color: var(--gris); font-style: normal; }
+
+main { max-width: 928px; margin: 0 auto; padding: 88px 48px 112px; }
+
+h1 { font-size: 40px; line-height: 1.2; font-weight: 700; letter-spacing: -.02em; }
+h1 span { display: inline-block; }
+.lema { margin-top: 6px; font-size: 20px; line-height: 1.5; color: var(--verde); }
+.gris { color: var(--gris); }
+
+/* Portada */
+
+.presentacion { margin-top: 48px; font-size: 24px; line-height: 1.5; text-wrap: pretty; }
+.presentacion ~ p { margin-top: 20px; }
+.enlaces { display: flex; flex-wrap: wrap; gap: 0 28px; margin-top: 12px; }
+.enlaces a { display: inline-flex; align-items: center; min-height: 44px; }
+
+.indice { list-style: none; margin-top: 80px; padding: 0; border-top: 1px solid var(--linea); }
+.indice li { border-bottom: 1px solid var(--linea); }
+.indice a {
+  display: grid;
+  grid-template-columns: 48px 190px minmax(0, 1fr) 150px;
+  gap: 16px;
+  align-items: baseline;
+  padding: 24px 0;
+  text-decoration: none;
+  transition: opacity .2s;
+}
+.indice a:hover { color: inherit; }
+.indice strong { justify-self: start; font-size: 20px; font-weight: 600; transition: color .2s; }
+.indice a:hover strong { color: var(--verde); }
+.indice small { font-size: 14px; }
+@media (hover: hover) {
+  .indice:has(a:hover) a:not(:hover) { opacity: .5; }
+}
+
+/* Proyectos */
+
+.entrada { margin-top: 40px; font-size: 18px; }
+.entrada + .entrada { margin-top: 16px; }
+
+.ficha { margin-top: 40px; border-top: 1px solid var(--linea); }
+.ficha div {
+  display: grid;
+  grid-template-columns: 238px minmax(0, 1fr);
+  gap: 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--linea);
+}
+.ficha dt { color: var(--gris); }
+
+h2 { margin: 64px 0 10px; font-size: 24px; line-height: 1.35; font-weight: 700; letter-spacing: -.01em; }
+
+figure { margin-top: 24px; }
+figure a { display: block; }
+figure img { width: 100%; border-radius: 4px; background: var(--panel); }
+figcaption { margin-top: 8px; font-size: 14px; color: var(--gris); }
+.ficha + figure { margin-top: 56px; }
+
+.panel { display: grid; place-items: center; padding: 60px 24px; background: var(--panel); border-radius: 4px; }
+.panel img { width: auto; border-radius: 26px; background: none; }
+
+.pareja { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: start; }
+
+.recorrido { list-style: none; margin-top: 24px; padding: 0; border-top: 1px solid var(--linea); }
+.recorrido li { display: grid; grid-template-columns: 238px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--linea); }
+.recorrido span { color: var(--gris); }
+
+.nota { margin-top: 64px; padding-top: 24px; border-top: 1px solid var(--linea); font-size: 14px; color: var(--gris); }
+
+.siguiente { margin-top: 96px; border-top: 1px solid var(--linea); border-bottom: 1px solid var(--linea); }
+.siguiente a { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 24px 0; text-decoration: none; }
+.siguiente strong { font-size: 20px; font-weight: 600; }
+
+/* Móvil */
+
+@media (max-width: 720px) {
+  main { padding: 40px 24px 64px; }
+  h1 { font-size: 32px; }
+  .presentacion { margin-top: 32px; font-size: 19px; }
+  .indice { margin-top: 48px; }
+  .indice a { grid-template-columns: 36px minmax(0, 1fr); gap: 4px 0; padding: 20px 0; }
+  .indice a > :nth-child(n + 3) { grid-column: 2; }
+  .indice small { font-size: 16px; }
+  .entrada { margin-top: 32px; font-size: 17px; }
+  .ficha div, .recorrido li { grid-template-columns: 104px minmax(0, 1fr); }
+  .panel { padding: 32px 24px; }
+  .siguiente { margin-top: 64px; }
+}
+@media (max-width: 520px) {
+  .pareja { grid-template-columns: 1fr; }
+}
+
+/* El nombre del proyecto viaja del índice a su página */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+}
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}

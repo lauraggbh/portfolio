@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>dondedonar · Laura Gómez</title>
+<meta name="description" content="Encontrar dónde donar no debería ser tan difícil. Un mapa que reúne puntos de donación que hoy están dispersos.">
+<meta name="theme-color" content="#191919">
+<meta property="og:title" content="dondedonar · Laura Gómez">
+<meta property="og:description" content="Encontrar dónde donar no debería ser tan difícil. Un mapa que reúne puntos de donación que hoy están dispersos.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23191919'/%3E%3Cpath d='M11 7v18h11' fill='none' stroke='%236fb58a' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="barra"><a href="index.html">Laura Gómez</a><i>/</i><span>dondedonar</span></header>
+<main id="contenido">
+<h1><span style="view-transition-name: dondedonar">dondedonar</span></h1>
+<p class="lema">Encontrar dónde donar no debería ser tan difícil</p>
+<p class="entrada">La información existe, pero está repartida entre organismos y comunidades autónomas, y cada uno la publica a su manera: listados, tablas o mapas. dondedonar la reúne en un único mapa.</p>
+<p class="entrada">Trabajo junto a un data curator: esa parte del equipo hace fiable el dato y yo lo convierto en una experiencia útil.</p>
+<dl class="ficha">
+  <div><dt>Papel</dt><dd>Product Designer</dd></div>
+  <div><dt>Equipo</dt><dd>Data curator y yo</dd></div>
+  <div><dt>Alcance</dt><dd>Arquitectura de información, funcionalidades, flujos e interfaz</dd></div>
+  <div><dt>Web</dt><dd><a href="https://dondedonar.arredon.do/">dondedonar.arredon.do</a></dd></div>
+</dl>
+
+<h2>El problema</h2>
+<p>Cada comunidad muestra sus puntos de donación, fijos y móviles, de una manera distinta. Además, dentro de una misma comunidad la gestión puede cambiar según la entidad responsable.</p>
+<div class="pareja">
+<figure>
+  <a href="img/dondedonar-madrid.webp" title="Ver a tamaño completo"><img src="img/dondedonar-madrid.webp" width="2000" height="1208" alt="Web de la Comunidad de Madrid con los puntos de donación en listas de texto" loading="lazy"></a>
+  <figcaption>Comunidad de Madrid</figcaption>
+</figure>
+<figure>
+  <a href="img/dondedonar-valencia.webp" title="Ver a tamaño completo"><img src="img/dondedonar-valencia.webp" width="2000" height="1208" alt="Web de la Generalitat Valenciana con los puntos en una tabla por fecha" loading="lazy"></a>
+  <figcaption>Comunidad Valenciana</figcaption>
+</figure>
+</div>
+<div class="pareja">
+<figure>
+  <a href="img/dondedonar-castilla-y-leon.webp" title="Ver a tamaño completo"><img src="img/dondedonar-castilla-y-leon.webp" width="2000" height="1207" alt="Web de Castilla y León con tablas separadas para puntos fijos y móviles" loading="lazy"></a>
+  <figcaption>Castilla y León</figcaption>
+</figure>
+<figure>
+  <a href="img/dondedonar-andalucia.webp" title="Ver a tamaño completo"><img src="img/dondedonar-andalucia.webp" width="2000" height="1065" alt="Ficha de un centro en la web del Servicio Andaluz de Salud, con mapa" loading="lazy"></a>
+  <figcaption>Andalucía</figcaption>
+</figure>
+</div>
+
+<h2>Empezar por el mapa</h2>
+<p>Quien quiere donar necesita saber qué le queda cerca. El mapa responde a eso de un vistazo y reúne puntos fijos y móviles.</p>
+<figure>
+  <a href="img/dondedonar-mapa.webp" title="Ver a tamaño completo"><img src="img/dondedonar-mapa.webp" width="2000" height="1153" alt="dondedonar en Madrid: mapa con puntos fijos y móviles, lista por cercanía y ficha de un hospital" loading="lazy"></a>
+</figure>
+
+<h2>Responder a «¿puedo ir ahora?»</h2>
+<p>«Abierto ahora» y la consulta por día evitan revisar horarios uno a uno. Los filtros separan el tipo de donación y los puntos fijos de los móviles.</p>
+<div class="pareja">
+<figure>
+  <a href="img/dondedonar-lista.webp" title="Ver a tamaño completo"><img src="img/dondedonar-lista.webp" width="986" height="1846" alt="Lista de puntos filtrada por día, con el estado de cada centro" loading="lazy"></a>
+</figure>
+<figure>
+  <a href="img/dondedonar-ficha.webp" title="Ver a tamaño completo"><img src="img/dondedonar-ficha.webp" width="692" height="696" alt="Ficha de un centro abierto ahora, con dirección, horario y botón Cómo llegar" loading="lazy"></a>
+</figure>
+</div>
+
+<h2>El recorrido</h2>
+<ol class="recorrido">
+  <li>¿Qué quieres donar? <span>Sangre, plasma o médula</span></li>
+  <li>¿Dónde? <span>Comunidad autónoma</span></li>
+  <li>Centros disponibles <span>Abierto ahora</span></li>
+  <li>Centro seleccionado <span>Dirección, horario y cómo llegar</span></li>
+</ol>
+<figure>
+  <a href="img/dondedonar-recorrido.webp" title="Ver a tamaño completo"><img src="img/dondedonar-recorrido.webp" width="2000" height="1208" alt="Selector de comunidad autónoma y filtros de donación sobre el mapa" loading="lazy"></a>
+</figure>
+
+<h2>Diseñar con Claude Code</h2>
+<p>Usamos Claude Code para explorar los datos, construir y mantener el backend y probar ideas con rapidez. Las decisiones de producto y de diseño son nuestras.</p>
+<div class="pareja">
+<figure>
+  <a href="img/dondedonar-codigo.webp" title="Ver a tamaño completo"><img src="img/dondedonar-codigo.webp" width="1494" height="1992" alt="Un portátil en una cafetería con el código que recoge los puntos de donación" loading="lazy"></a>
+</figure>
+<figure>
+  <a href="img/dondedonar-pantalla.webp" title="Ver a tamaño completo"><img src="img/dondedonar-pantalla.webp" width="1494" height="1992" alt="dondedonar abierto en un portátil, con el mapa de España" loading="lazy"></a>
+</figure>
+</div>
+
+<h2>Dónde está hoy</h2>
+<p>Es un MVP en evolución.</p>
+
+<nav class="siguiente" aria-label="Siguiente proyecto"><a href="pibank.html"><span class="gris">Siguiente</span><strong>Pibank</strong></a></nav>
+</main>
+</body>
+</html>

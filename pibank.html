@@ -1,41 +1,90 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Pibank 2.0 — Laura Gómez</title>
-  <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pibank · Laura Gómez</title>
+<meta name="description" content="Hacer una transferencia sin pensar en el proceso. Rediseño de la banca electrónica: flujos, casos de error e interfaz.">
+<meta name="theme-color" content="#191919">
+<meta property="og:title" content="Pibank · Laura Gómez">
+<meta property="og:description" content="Hacer una transferencia sin pensar en el proceso. Rediseño de la banca electrónica: flujos, casos de error e interfaz.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23191919'/%3E%3Cpath d='M11 7v18h11' fill='none' stroke='%236fb58a' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilos.css">
 </head>
 <body>
-  <main>
-    <a class="back" href="index.html">← Laura Gómez</a>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="barra"><a href="index.html">Laura Gómez</a><i>/</i><span>Pibank</span></header>
+<main id="contenido">
+<h1><span style="view-transition-name: pibank">Pibank</span></h1>
+<p class="lema">Hacer una transferencia sin pensar en el proceso</p>
+<p class="entrada">Rediseño de la banca electrónica de Pibank para iOS, Android y web. Trabajé dentro del sprint con negocio y desarrollo, desde los requisitos y los casos de uso hasta el diseño de interfaz y la entrega.</p>
+<dl class="ficha">
+  <div><dt>Papel</dt><dd>UX/UI Designer, dentro del sprint</dd></div>
+  <div><dt>Equipo</dt><dd>Negocio y desarrollo</dd></div>
+  <div><dt>Alcance</dt><dd>Login, transferencia, área personal y documentación</dd></div>
+  <div><dt>Plataformas</dt><dd><a href="https://apps.apple.com/es/app/pibank/id6752624386">iOS</a>, <a href="https://play.google.com/store/apps/details?id=es.pibank.app">Android</a> y web</dd></div>
+</dl>
 
-    <article>
-      <p class="case-num">02</p>
-      <h1 class="case-title">Pibank 2.0</h1>
-      <p class="case-sub">Rediseño de la banca electrónica · iOS · Android · Web</p>
+<figure>
+  <a href="img/pibank-portada.webp" title="Ver a tamaño completo"><img src="img/pibank-portada.webp" width="1730" height="974" alt="Cuatro pantallas de la app de Pibank: inicio, cuenta remunerada, importe de una transferencia y buzón"></a>
+</figure>
 
-      <p class="lead">Rediseño de la experiencia digital de Pibank, trabajando en la definición de flujos y casos de uso, desde la conceptualización hasta el diseño de las interfaces para web, Android e iOS.</p>
+<h2>El reto</h2>
+<p>Enviar dinero parece un único flujo, pero cambia según la persona: cuántas cuentas tiene, si ya guardó destinatarios o a qué país envía. Había que cubrir todos los casos sin trasladar esa complejidad a la pantalla.</p>
 
-      <figure><img src="img/pibank-portada.jpg" alt="Pantallas de la app de Pibank en las tiendas de aplicaciones" width="1600" height="659" loading="lazy"></figure>
+<h2>Pedir solo lo necesario</h2>
+<p>Si la persona tiene una única cuenta, no le preguntamos desde cuál quiere enviar. Si no tiene favoritos, pasa directamente a introducir el destinatario.</p>
+<figure class="panel">
+  <img src="img/pibank-pantalla-1.webp" width="260" height="560" alt="Pantalla «¿A quién se lo quieres enviar?», con la opción de nuevo destinatario y la lista de favoritos" loading="lazy">
+</figure>
 
-      <h2>Mi papel</h2>
-      <p>UX/UI Designer, trabajando dentro de sprint junto a los equipos de negocio y desarrollo.</p>
+<h2>Que el IBAN decida el formulario</h2>
+<p>El flujo distingue si la cuenta es española, de la zona SEPA o de fuera de ella, y pide datos adicionales, como el código SWIFT, solo cuando hacen falta.</p>
+<figure class="panel">
+  <img src="img/pibank-pantalla-2.webp" width="258" height="560" alt="Formulario de cuenta de destino con titular, IBAN y código SWIFT o BIC" loading="lazy">
+</figure>
 
-      <h2>En qué trabajé</h2>
-      <p>Definición de necesidades y requisitos, validaciones con desarrollo, arquitectura de información, flujos, conceptualización, diseño UI y preparación de entregables para desarrollo.</p>
-      <ul>
-        <li>Proceso de login</li>
-        <li>Proceso de transferencia</li>
-        <li>Área personal</li>
-        <li>Documentación</li>
-      </ul>
+<h2>Diseñar también lo que falla</h2>
+<p>Definí qué ocurre cuando no cargan los favoritos o cuando alguien quiere cancelar a mitad de la operación, para que siempre haya una salida clara.</p>
+<figure class="panel">
+  <img src="img/pibank-pantalla-3.webp" width="300" height="449" alt="Aviso «Tus cuentas favoritas no están disponibles en este momento», con la opción de nuevo destinatario activa" loading="lazy">
+</figure>
+<figure>
+  <a href="img/pibank-buzon.webp" title="Ver a tamaño completo"><img src="img/pibank-buzon.webp" width="2222" height="1810" alt="Diagrama del buzón con sus estados vacíos y mensajes de error" loading="lazy"></a>
+  <figcaption>Estados vacíos y errores del buzón</figcaption>
+</figure>
 
-      <figure><img src="img/pibank-pantallas.jpg" alt="Pantallas de los flujos de login, transferencia y área personal" width="1600" height="767" loading="lazy"></figure>
-    </article>
+<h2>De móvil a web</h2>
+<p>La gestión de favoritos mantiene los mismos pasos y acciones en la app y en la web. Cambia la distribución, no la forma de usarla.</p>
+<figure>
+  <a href="img/pibank-app-web.webp" title="Ver a tamaño completo"><img src="img/pibank-app-web.webp" width="2786" height="1586" alt="Gestión de favoritos en la app y en la web, una al lado de la otra" loading="lazy"></a>
+</figure>
 
-    <a class="next" href="bbva.html"><small>Siguiente proyecto</small><span>03 — BBVA →</span></a>
-  </main>
-  <footer>© 2026 Laura Gómez</footer>
+<h2>Resultado</h2>
+<p>La nueva app está disponible en iOS y Android.</p>
+<figure>
+  <a href="img/pibank-tienda.webp" title="Ver a tamaño completo"><img src="img/pibank-tienda.webp" width="2000" height="824" alt="Imágenes de la app de Pibank en la tienda de aplicaciones" loading="lazy"></a>
+</figure>
+
+<h2>El flujo completo</h2>
+<figure>
+  <a href="img/pibank-flujo.webp" title="Ver a tamaño completo"><img src="img/pibank-flujo.webp" width="3054" height="1626" alt="Diagrama completo de una transferencia a otras cuentas" loading="lazy"></a>
+</figure>
+<figure>
+  <a href="img/pibank-caminos.webp" title="Ver a tamaño completo"><img src="img/pibank-caminos.webp" width="3436" height="1804" alt="Diagrama con los caminos de la transferencia" loading="lazy"></a>
+  <figcaption>Los caminos según las cuentas y los favoritos de cada persona</figcaption>
+</figure>
+<figure>
+  <a href="img/pibank-internacional.webp" title="Ver a tamaño completo"><img src="img/pibank-internacional.webp" width="3448" height="1838" alt="Diagrama de transferencia internacional y de alto importe" loading="lazy"></a>
+  <figcaption>Transferencia fuera de la zona SEPA: se pide el código SWIFT y se avisa del coste</figcaption>
+</figure>
+<figure>
+  <a href="img/pibank-errores.webp" title="Ver a tamaño completo"><img src="img/pibank-errores.webp" width="2006" height="1908" alt="Mensajes de error agrupados: falta información, coincide información y errores de saldo" loading="lazy"></a>
+</figure>
+
+<nav class="siguiente" aria-label="Siguiente proyecto"><a href="bbva.html"><span class="gris">Siguiente</span><strong>BBVA</strong></a></nav>
+</main>
 </body>
 </html>
