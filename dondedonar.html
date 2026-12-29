@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>dondedonar · Laura Gómez</title>
-<meta name="description" content="Encontrar dónde donar no debería ser tan difícil. Un mapa que reúne puntos de donación que hoy están dispersos.">
+<meta name="description" content="Encontrar dónde donar no debería ser tan difícil. Un mapa que reúne puntos de donación.">
 <meta name="theme-color" content="#191919">
 <meta property="og:title" content="dondedonar · Laura Gómez">
-<meta property="og:description" content="Encontrar dónde donar no debería ser tan difícil. Un mapa que reúne puntos de donación que hoy están dispersos.">
+<meta property="og:description" content="Encontrar dónde donar no debería ser tan difícil. Un mapa que reúne puntos de donación.">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23191919'/%3E%3Cpath d='M11 7v18h11' fill='none' stroke='%236fb58a' stroke-width='4'/%3E%3C/svg%3E">
 <link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
@@ -15,7 +15,15 @@
 </head>
 <body>
 <a class="saltar" href="#contenido">Saltar al contenido</a>
-<header class="barra"><a href="index.html">Laura Gómez</a><i>/</i><span>dondedonar</span></header>
+<header class="barra"><a href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m6-6-6 6 6 6"/></svg>Laura Gómez</a><i>/</i><details class="menu">
+  <summary>dondedonar<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+  <ul>
+    <li><a href="pibank.html" class="m-pibank">Pibank</a></li>
+    <li><a href="bbva.html" class="m-bbva">BBVA</a></li>
+    <li><a href="dondedonar.html" class="m-dondedonar" aria-current=page>dondedonar</a></li>
+    <li><a href="amadeus.html" class="m-amadeus">Amadeus</a></li>
+  </ul>
+</details></header>
 <main id="contenido" class="proyecto">
 <div class="cabeza">
 <div>
@@ -23,9 +31,10 @@
 <p class="lema m-dondedonar">Encontrar dónde donar no debería ser tan difícil</p>
 </div>
 <div>
-<p class="entrada">La información existe, pero está repartida entre organismos y comunidades autónomas, y cada uno la publica a su manera: listados, tablas o mapas. dondedonar la reúne en un único mapa.</p>
-<p class="entrada">Trabajo junto a un data curator: esa parte del equipo hace fiable el dato y yo lo convierto en una experiencia útil.</p>
+<p class="entrada">dondedonar reúne en un único mapa los puntos fijos y móviles donde donar sangre, plasma o médula.</p>
+<p class="entrada">Trabajo con un data curator, que hace fiable el dato. Yo lo convierto en una experiencia útil: arquitectura, flujos, funcionalidades e interfaz.</p>
 <dl class="ficha">
+  <div><dt>Años</dt><dd>2025 – actualidad</dd></div>
   <div><dt>Papel</dt><dd>Product Designer</dd></div>
   <div><dt>Equipo</dt><dd>Data curator y yo</dd></div>
   <div><dt>Alcance</dt><dd>Arquitectura de información, funcionalidades, flujos e interfaz</dd></div>
@@ -37,7 +46,7 @@
 <section class="fila">
 <div class="texto">
 <h2>El problema</h2>
-<p>Cada comunidad muestra sus puntos de donación, fijos y móviles, de una manera distinta. Además, dentro de una misma comunidad la gestión puede cambiar según la entidad responsable.</p>
+<p>La información existe, pero cada comunidad la publica a su manera: listados, tablas o mapas. A veces cambia incluso dentro de la misma comunidad, según la entidad responsable. Estas cuatro webs responden a la misma pregunta.</p>
 </div>
 <div class="imagenes dos">
 <figure>
@@ -62,7 +71,7 @@
 <section class="fila">
 <div class="texto">
 <h2>Empezar por el mapa</h2>
-<p>Quien quiere donar necesita saber qué le queda cerca. El mapa responde a eso de un vistazo y reúne puntos fijos y móviles.</p>
+<p>Si quieres donar, lo primero es saber qué te queda cerca. El mapa lo responde de un vistazo.</p>
 </div>
 <div class="imagenes">
 <figure>
@@ -106,7 +115,7 @@
 <section class="fila">
 <div class="texto">
 <h2>Diseñar con Claude Code</h2>
-<p>Usamos Claude Code para explorar los datos, construir y mantener el backend y probar ideas con rapidez. Las decisiones de producto y de diseño son nuestras.</p>
+<p>Con Claude Code exploramos los datos, construimos el backend y probamos ideas con rapidez. Qué hacer y cómo se usa lo decide el equipo.</p>
 </div>
 <div class="imagenes dos">
 <figure class="alta">
@@ -120,10 +129,11 @@
 
 <section class="fila">
 <h2>Dónde está hoy</h2>
-<div class="cuerpo"><p>Es un MVP en evolución.</p></div>
+<div class="cuerpo"><p>Es un MVP en evolución, con puntos de todas las comunidades de España. Ahora trabajo en el posicionamiento SEO y en cómo acercarlo a la gente.</p></div>
 </section>
 
 <nav class="siguiente" aria-label="Siguiente proyecto"><a href="amadeus.html" class="m-amadeus"><span class="gris">Siguiente</span><strong>Amadeus</strong></a></nav>
 </main>
+<script src="menu.js" defer></script>
 </body>
 </html>

@@ -25,7 +25,7 @@
 
 * { box-sizing: border-box; }
 
-html { -webkit-text-size-adjust: 100%; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 64px; }
 
 body {
   margin: 0;
@@ -46,7 +46,7 @@ a:hover { color: var(--verde); }
 
 img { display: block; max-width: 100%; height: auto; }
 
-.saltar { position: absolute; left: 16px; top: -60px; padding: 10px 16px; background: var(--panel); z-index: 1; }
+.saltar { position: absolute; left: 16px; top: -60px; padding: 10px 16px; background: var(--panel); z-index: 2; }
 .saltar:focus { top: 8px; }
 
 /* Estructura */
@@ -59,9 +59,34 @@ img { display: block; max-width: 100%; height: auto; }
   padding: 0 16px;
   font-size: 14px;
 }
-.barra a { display: inline-flex; align-items: center; min-height: 44px; color: var(--gris); text-decoration: none; }
+/* En los proyectos se queda fija, para poder volver desde cualquier punto */
+.barra:has(a) { position: sticky; top: 0; z-index: 1; background: var(--fondo); border-bottom: 1px solid var(--linea); }
+.barra svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+.barra a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; color: var(--gris); text-decoration: none; }
 .barra a:hover { color: var(--verde); }
 .barra i { color: var(--gris); font-style: normal; }
+
+.menu { position: relative; }
+.menu summary { display: flex; align-items: center; gap: 8px; min-height: 44px; cursor: pointer; list-style: none; }
+.menu summary::-webkit-details-marker { display: none; }
+.menu summary svg { color: var(--gris); transition: transform .2s; }
+.menu summary:hover svg { color: inherit; }
+.menu[open] summary svg { transform: rotate(180deg); }
+.menu ul {
+  position: absolute;
+  top: 100%;
+  left: -16px;
+  min-width: 200px;
+  margin: 0;
+  padding: 8px 0;
+  list-style: none;
+  background: var(--panel);
+  border: 1px solid var(--linea);
+  border-radius: 4px;
+}
+.menu li a { display: flex; padding: 0 16px; color: var(--texto); }
+.menu li a:is(:hover, :focus-visible, [aria-current]) { color: var(--marca); }
+.menu li a:focus-visible { outline-offset: -4px; }
 
 main { max-width: 928px; margin: 0 auto; padding: 88px 48px 112px; }
 
@@ -143,7 +168,7 @@ h1 span { display: inline-block; }
 .ficha dt { color: var(--gris); }
 
 .fila { display: grid; grid-template-columns: 320px minmax(0, 1fr); gap: 64px; margin-top: 112px; }
-.texto { position: sticky; top: 48px; align-self: start; }
+.texto { position: sticky; top: 93px; align-self: start; }
 .cuerpo { max-width: 62ch; font-size: 18px; }
 .imagenes { display: grid; gap: 16px; }
 .dos { grid-template-columns: 1fr 1fr; align-items: start; }

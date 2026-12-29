@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BBVA · Laura Gómez</title>
-<meta name="description" content="Ordenar un proceso largo para que se entienda paso a paso. Un proceso interno largo, ordenado por fases.">
+<meta name="description" content="Ordenar un proceso largo para que se entienda paso a paso. Diseño y mejora de flujos en el ecosistema de Salesforce.">
 <meta name="theme-color" content="#191919">
 <meta property="og:title" content="BBVA · Laura Gómez">
-<meta property="og:description" content="Ordenar un proceso largo para que se entienda paso a paso. Un proceso interno largo, ordenado por fases.">
+<meta property="og:description" content="Ordenar un proceso largo para que se entienda paso a paso. Diseño y mejora de flujos en el ecosistema de Salesforce.">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23191919'/%3E%3Cpath d='M11 7v18h11' fill='none' stroke='%236fb58a' stroke-width='4'/%3E%3C/svg%3E">
 <link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
@@ -15,7 +15,15 @@
 </head>
 <body>
 <a class="saltar" href="#contenido">Saltar al contenido</a>
-<header class="barra"><a href="index.html">Laura Gómez</a><i>/</i><span>BBVA</span></header>
+<header class="barra"><a href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m6-6-6 6 6 6"/></svg>Laura Gómez</a><i>/</i><details class="menu">
+  <summary>BBVA<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+  <ul>
+    <li><a href="pibank.html" class="m-pibank">Pibank</a></li>
+    <li><a href="bbva.html" class="m-bbva" aria-current=page>BBVA</a></li>
+    <li><a href="dondedonar.html" class="m-dondedonar">dondedonar</a></li>
+    <li><a href="amadeus.html" class="m-amadeus">Amadeus</a></li>
+  </ul>
+</details></header>
 <main id="contenido" class="proyecto">
 <div class="cabeza">
 <div>
@@ -23,8 +31,10 @@
 <p class="lema m-bbva">Ordenar un proceso largo para que se entienda paso a paso</p>
 </div>
 <div>
-<p class="entrada">Trabajo en la evolución de una herramienta interna de BBVA sobre Salesforce. Reviso flujos existentes, detecto fricciones y defino nuevos casos de uso junto a negocio y desarrollo.</p>
+<p class="entrada">Trabajo en una herramienta interna de BBVA sobre Salesforce. Analizo los flujos que ya existen, detecto qué se puede mejorar y defino casos de uso nuevos con negocio y desarrollo.</p>
+<p class="entrada">Uno de los flujos se hacía antes en otro entorno: lo he construido de nuevo, adaptándolo a Salesforce y a los requisitos de negocio.</p>
 <dl class="ficha">
+  <div><dt>Años</dt><dd>2025 – actualidad</dd></div>
   <div><dt>Papel</dt><dd>UX/UI Designer</dd></div>
   <div><dt>Equipo</dt><dd>Negocio y desarrollo</dd></div>
   <div><dt>Plataforma</dt><dd>Salesforce</dd></div>
@@ -38,18 +48,18 @@
 
 <section class="fila">
 <h2>El reto</h2>
-<div class="cuerpo"><p>Un mismo proceso tiene variantes según el tipo de cliente y reúne información de distintas áreas. La interfaz tiene que dejar claro en qué punto está cada solicitud y qué falta para avanzar.</p></div>
+<div class="cuerpo"><p>El mismo proceso cambia según el tipo de cliente y junta información de varias áreas. Quien lo usa necesita saber siempre dos cosas: en qué punto está la solicitud y qué falta para avanzar.</p></div>
 </section>
 
 <section class="fila">
 <h2>Cómo trabajo</h2>
-<div class="cuerpo"><p>Empiezo por las preguntas: qué necesita negocio, qué casos existen y cuáles son excepciones. Después dibujo la arquitectura y los flujos, los valido con negocio y desarrollo, y paso a la interfaz. Registro cada versión y sus cambios para que el equipo sepa qué está validado.</p></div>
+<div class="cuerpo"><p>Empiezo preguntando: qué necesita negocio, qué casos existen y cuáles son excepciones. Con eso dibujo los flujos y los valido con negocio y desarrollo antes de pasar a la interfaz. Registro cada versión para que el equipo sepa qué está validado.</p></div>
 </section>
 
 <section class="fila">
 <div class="texto">
 <h2>Un proceso por fases</h2>
-<p>La persona ve las fases completadas, la actual y las pendientes. Los datos de la solicitud permanecen a la vista mientras avanza.</p>
+<p>La barra superior marca las fases hechas, la actual y las que quedan. Los datos de la solicitud siguen a la vista en todas.</p>
 </div>
 <div class="imagenes">
 <figure>
@@ -64,7 +74,8 @@
 <section class="fila">
 <div class="texto">
 <h2>Partir del sistema de diseño</h2>
-<p>Uso Lightning Design System 2 para que las pantallas nuevas sean coherentes con Salesforce y más fáciles de implementar.</p>
+<p>Uso Lightning Design System 2: las pantallas nuevas encajan con el resto de Salesforce y son más fáciles de implementar.</p>
+<p>Sus componentes estándar son limitados y no siempre permiten todo lo que negocio necesita.</p>
 </div>
 <div class="imagenes">
 <figure>
@@ -78,5 +89,6 @@
 
 <nav class="siguiente" aria-label="Siguiente proyecto"><a href="dondedonar.html" class="m-dondedonar"><span class="gris">Siguiente</span><strong>dondedonar</strong></a></nav>
 </main>
+<script src="menu.js" defer></script>
 </body>
 </html>
